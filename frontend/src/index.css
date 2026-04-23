@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Syne", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-bg-primary: #080a0f;
+  --color-surface: #0e1117;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: #080a0f;
+  color: #f4f4f5;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body.light {
+  background: #f4f6fb;
+  color: #09090b;
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 1) 0.7px, transparent 0.7px);
+  background-size: 16px 16px;
+}
